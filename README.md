@@ -39,6 +39,8 @@ Copy the skill directory into your project's `.github/` folder and VS Code Copil
 
 PRs welcome. Each skill lives in its own directory with a `SKILL.md`. See `.github/copilot-instructions.md` for the format and conventions.
 
+Significant decisions about how the repository is organized are recorded in [`docs/adr/`](docs/adr/README.md).
+
 ## Related
 
 - [playdate-mcp](https://github.com/wintermuted/playdate-mcp) — MCP server for live Playdate tooling (build, simulate, test)
