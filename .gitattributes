@@ -1,0 +1,2 @@
+# Check text files out with LF line endings on every platform, so Markdown written on Windows matches.
+* text=auto eol=lf
